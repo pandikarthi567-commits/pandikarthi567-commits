@@ -15,16 +15,26 @@ I build full-stack web applications and .NET software, and I'm expanding my expe
 
 ## Professional experience
 
-| Role | Focus |
-| :--- | :--- |
-| .NET Software Developer | Windows Forms applications, VB.NET / C#, Oracle SQL, debugging and business workflows |
-| MERN Stack Developer — Internship | React, Node.js, Express, MongoDB, REST APIs and full-stack applications |
+<img src="./assets/cards/experience.svg" width="100%" alt=".NET Software Developer: Windows Forms, VB.NET, C#, Oracle SQL, debugging and business workflows. MERN internship: React, Node.js, Express, MongoDB, REST APIs and full-stack applications."/>
+
+<details><summary>Experience details</summary>
+
+- **.NET Software Developer:** Windows Forms applications, VB.NET / C#, Oracle SQL, debugging and business workflows.
+- **MERN Stack Developer — Internship:** React, Node.js, Express, MongoDB, REST APIs and full-stack applications.
+
+</details>
 
 ## Education & achievements
+
+<img src="./assets/cards/education.svg" width="100%" alt="B.Sc. Computer Science, VHNSNC, Virudhunagar, 2023–2026, Madurai Kamaraj University. Best Project Award 2025, face recognition attendance. IBM SkillsBuild learning in machine learning and Python."/>
+
+<details><summary>Education and achievement details</summary>
 
 - **B.Sc. Computer Science (2023–2026)** — VHNSNC, Virudhunagar, affiliated with Madurai Kamaraj University.
 - **Best Project Award (2025)** — Intra-college tech symposium, face recognition attendance project.
 - IBM SkillsBuild learning in machine learning and Python for data analysis.
+
+</details>
 
 ## Technology stack
 
@@ -58,7 +68,7 @@ Explore my full-stack, AI and machine learning projects. Click a project image t
 <tr>
 <td width="50%" valign="top">
 <h3>Universal Chatbot API Studio</h3>
-<a href="https://universal-chat-bot-ai.vercel.app/"><img src="https://raw.githubusercontent.com/pandikarthi567-commits/My-Portfolio/main/public/Images/universal-chatbot-overview.png" width="100%" alt="Universal Chatbot API Studio application overview"/></a>
+<a href="https://universal-chat-bot-ai.vercel.app/"><img src="./assets/cards/chatbot.svg" width="100%" alt="Universal Chatbot API Studio application overview"/></a>
 <p>A multi-application conversational AI platform for querying registered business databases, APIs and documents through natural language.</p>
 <p><strong>Key features:</strong> Project-based access, question interpretation with NLTK, configured data routing, source details and conversation history.</p>
 <p><strong>Technology:</strong> React · Node.js · Python · FastAPI · NLTK · MongoDB · SQL</p>
@@ -66,7 +76,7 @@ Explore my full-stack, AI and machine learning projects. Click a project image t
 </td>
 <td width="50%" valign="top">
 <h3>AI Job Portal &amp; Resume Screening</h3>
-<a href="https://jobportal-frontend-lac.vercel.app/"><img src="https://raw.githubusercontent.com/pandikarthi567-commits/My-Portfolio/main/public/Images/Job%20Portal.png" width="100%" alt="AI job portal project screenshot"/></a>
+<a href="https://jobportal-frontend-lac.vercel.app/"><img src="./assets/cards/job-portal.svg" width="100%" alt="AI job portal project screenshot"/></a>
 <p>An end-to-end recruitment portal with automated resume screening and candidate ranking for recruiters and job seekers.</p>
 <p><strong>Key features:</strong> NLP similarity matching, role-based authentication, applicant tracking, interview scheduling, resume builder and email alerts.</p>
 <p><strong>Technology:</strong> React · Node.js · Express · MongoDB · Python NLP · JWT</p>
@@ -76,8 +86,8 @@ Explore my full-stack, AI and machine learning projects. Click a project image t
 <tr>
 <td width="50%" valign="top">
 <h3>Medical Shop — Customer &amp; Admin</h3>
-<a href="https://medical-shop-client.vercel.app/"><img src="https://raw.githubusercontent.com/pandikarthi567-commits/My-Portfolio/main/public/Images/Medical%20Shop%20Client.png" width="49%" alt="Medical Shop customer storefront"/></a>
-<a href="https://medical-shop-admin-six.vercel.app/admin/login"><img src="https://raw.githubusercontent.com/pandikarthi567-commits/My-Portfolio/main/public/Images/Medical%20Admin.png" width="49%" alt="Medical Shop administrative dashboard"/></a>
+<a href="https://medical-shop-client.vercel.app/"><img src="./assets/cards/medical-client.svg" width="49%" alt="Medical Shop customer storefront"/></a>
+<a href="https://medical-shop-admin-six.vercel.app/admin/login"><img src="./assets/cards/medical-admin.svg" width="49%" alt="Medical Shop administrative dashboard"/></a>
 <p>A dual-portal medical shop platform with a responsive customer storefront and dedicated administration dashboard.</p>
 <p><strong>Key features:</strong> Product browsing, authenticated ordering, inventory management, medicine and user management.</p>
 <p><strong>Technology:</strong> React · Node.js · Express · MongoDB · REST API</p>
@@ -85,7 +95,7 @@ Explore my full-stack, AI and machine learning projects. Click a project image t
 </td>
 <td width="50%" valign="top">
 <h3>Blood Bank Management System</h3>
-<a href="https://bloodmanagement-123.vercel.app/login"><img src="https://raw.githubusercontent.com/pandikarthi567-commits/My-Portfolio/main/public/Images/Blood%20Management.png" width="100%" alt="Blood bank management application screenshot"/></a>
+<a href="https://bloodmanagement-123.vercel.app/login"><img src="./assets/cards/blood-bank.svg" width="100%" alt="Blood bank management application screenshot"/></a>
 <p>A role-based platform for managing donors, testing, blood inventory, hospital requests and blood issuance.</p>
 <p><strong>Key features:</strong> Blood compatibility checks, expiry tracking, role-specific dashboards, reporting and audit logs.</p>
 <p><strong>Technology:</strong> React · Vite · Tailwind CSS · PHP · MySQL</p>
@@ -95,7 +105,7 @@ Explore my full-stack, AI and machine learning projects. Click a project image t
 <tr>
 <td width="50%" valign="top">
 <h3>Machine Learning Prediction Studio</h3>
-<a href="https://machine-learning-algorithms.streamlit.app/"><img src="https://raw.githubusercontent.com/pandikarthi567-commits/My-Portfolio/main/public/Images/MAchine%20learning.png" width="100%" alt="Machine learning Streamlit dashboard screenshot"/></a>
+<a href="https://machine-learning-algorithms.streamlit.app/"><img src="./assets/cards/ml-studio.svg" width="100%" alt="Machine learning Streamlit dashboard screenshot"/></a>
 <p>An interactive ML learning and predictive analytics dashboard for exploring datasets and evaluating machine learning models.</p>
 <p><strong>Key features:</strong> Data preprocessing, exploratory analysis, visualizations, classification, regression and model comparison.</p>
 <p><strong>Technology:</strong> Python · Streamlit · Scikit-learn · Pandas · NumPy · Matplotlib</p>
@@ -103,7 +113,7 @@ Explore my full-stack, AI and machine learning projects. Click a project image t
 </td>
 <td width="50%" valign="top">
 <h3>Real-Time Biomechanical Analysis</h3>
-<a href="https://github.com/pandikarthi567-commits/Real_time_biomechanical_analysis"><img src="https://raw.githubusercontent.com/pandikarthi567-commits/My-Portfolio/main/public/Images/Real.png" width="100%" alt="Real-time biomechanical analysis project screenshot"/></a>
+<a href="https://github.com/pandikarthi567-commits/Real_time_biomechanical_analysis"><img src="./assets/cards/biomechanics.svg" width="100%" alt="Real-time biomechanical analysis project screenshot"/></a>
 <p>A computer vision application for tracking human body landmarks and estimating joint angles from live video.</p>
 <p><strong>Key features:</strong> Pose estimation, movement analysis, joint angle calculation, FPS and inference-latency monitoring.</p>
 <p><strong>Technology:</strong> Python · Computer Vision · Pose Estimation · Real-Time Video</p>

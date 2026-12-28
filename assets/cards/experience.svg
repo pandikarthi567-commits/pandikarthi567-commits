@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="189" viewBox="0 0 1000 189"><defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#122443"/><stop offset="1" stop-color="#1b1733"/></linearGradient></defs><g transform="translate(8 8)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 3;0 0" dur="7s" begin="-0s" repeatCount="indefinite"/>
+<rect x="1" y="1" width="480" height="171" rx="16" fill="url(#panel)" stroke="#536e9f" stroke-opacity=".7"/>
+<rect x="2.5" y="2.5" width="477" height="168" rx="15" fill="none" stroke="#87b6ff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="90 1220"><animate attributeName="stroke-dashoffset" values="0;-1310" dur="12s" begin="-0s" repeatCount="indefinite"/></rect>
+<rect x="21" y="23" width="4" height="27" rx="2" fill="#87b6ff"/>
+<text x="36" y="42" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#87b6ff" letter-spacing=".8">PROFESSIONAL EXPERIENCE</text>
+<text x="22" y="83" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff">.NET Software Developer</text>
+<text x="22" y="111" font-family="Arial,sans-serif" font-size="17" fill="#bdcbe4">Windows Forms · VB.NET / C# · Oracle SQL</text><text x="22" y="134" font-family="Arial,sans-serif" font-size="17" fill="#bdcbe4">Debugging and business workflows</text>
+</g></g><g transform="translate(510 8)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 3;0 0" dur="7s" begin="-2s" repeatCount="indefinite"/>
+<rect x="1" y="1" width="480" height="171" rx="16" fill="url(#panel)" stroke="#536e9f" stroke-opacity=".7"/>
+<rect x="2.5" y="2.5" width="477" height="168" rx="15" fill="none" stroke="#91dedb" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="90 1220"><animate attributeName="stroke-dashoffset" values="0;-1310" dur="12s" begin="-2s" repeatCount="indefinite"/></rect>
+<rect x="21" y="23" width="4" height="27" rx="2" fill="#91dedb"/>
+<text x="36" y="42" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#91dedb" letter-spacing=".8">INTERNSHIP</text>
+<text x="22" y="83" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff">MERN Stack Developer</text>
+<text x="22" y="111" font-family="Arial,sans-serif" font-size="17" fill="#bdcbe4">React · Node.js · Express · MongoDB</text><text x="22" y="134" font-family="Arial,sans-serif" font-size="17" fill="#bdcbe4">REST APIs and full-stack applications</text>
+</g></g></svg>
