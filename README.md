@@ -13,6 +13,19 @@
 
 I build full-stack web applications and .NET software, and I'm expanding my expertise in artificial intelligence and machine learning. I enjoy translating real business problems into useful, scalable applications.
 
+## Professional experience
+
+| Role | Focus |
+| :--- | :--- |
+| .NET Software Developer | Windows Forms applications, VB.NET / C#, Oracle SQL, debugging and business workflows |
+| MERN Stack Developer — Internship | React, Node.js, Express, MongoDB, REST APIs and full-stack applications |
+
+## Education & achievements
+
+- **B.Sc. Computer Science (2023–2026)** — VHNSNC, Virudhunagar, affiliated with Madurai Kamaraj University.
+- **Best Project Award (2025)** — Intra-college tech symposium, face recognition attendance project.
+- IBM SkillsBuild learning in machine learning and Python for data analysis.
+
 ## Technology stack
 
 **Frontend**
@@ -45,6 +58,31 @@ I build full-stack web applications and .NET software, and I'm expanding my expe
 | Universal ChatBot AI | Natural language processing and API-driven chatbot | [Open](https://universal-chat-bot-ai.vercel.app/) |
 | Medical Shop | Full-stack medical shop application | [Customer](https://medical-shop-client.vercel.app/) · [Admin](https://medical-shop-admin-six.vercel.app/admin/login) |
 | Machine Learning Algorithms | Interactive ML learning and demonstrations using Python and Streamlit | [Open](https://machine-learning-algorithms.streamlit.app/) |
+
+## My AI & ML learning journey
+
+- Strengthening Python, NumPy, pandas and data preprocessing.
+- Exploring supervised and unsupervised learning, model evaluation and feature engineering.
+- Working on NLP, resume matching, intelligent chatbot APIs and AI-assisted applications.
+- Learning how to integrate ML models into full-stack applications using FastAPI and Streamlit.
+
+## Portfolio & collaboration
+
+- [Developer portfolio repository](https://github.com/pandikarthi567-commits/My-Portfolio)
+- Interested in opportunities in MERN full-stack development, .NET software development and AI/ML application development.
+- Open to collaborating on practical software projects and learning new technologies.
+
+## Developer mini game
+
+<div align="center">
+
+<a href="./game/README.md"><img src="./assets/orbit-courier.svg" width="100%" alt="Play Orbit Courier — an original animated space logic game"/></a>
+
+[**Play Orbit Courier**](./game/README.md)
+
+Complete three space-navigation and coding challenges. No installation or external hosting required.
+
+</div>
 
 ## GitHub activity
 
